@@ -5,19 +5,19 @@
   "building": "Peak Villa Suite",
   "source": "airbnb",
   "source_status": "OK",
-  "booking_status": "OK",
-  "ref_price": 15400,
-  "fail_detail": "",
+  "booking_status": "失敗",
+  "ref_price": null,
+  "fail_detail": "Booking: Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation",
   "occ": {
-   "7": 71,
+   "7": 57,
    "30": 43,
-   "60": 55,
-   "90": 37
+   "60": 53,
+   "90": 36
   },
-  "booked_60": 33,
+  "booked_60": 32,
   "new_book": 0,
   "cancel": 0,
-  "est_rev_60": 508200
+  "est_rev_60": null
  },
  {
   "name": "クレインハウス Crane / Crane House",
@@ -29,13 +29,13 @@
   "ref_price": null,
   "fail_detail": "",
   "occ": {
-   "7": 71,
+   "7": 86,
    "30": 43,
-   "60": 37,
-   "90": 26
+   "60": 42,
+   "90": 29
   },
-  "booked_60": 22,
-  "new_book": 0,
+  "booked_60": 25,
+  "new_book": 3,
   "cancel": 0,
   "est_rev_60": null
  },
@@ -49,9 +49,9 @@
   "ref_price": null,
   "fail_detail": "",
   "occ": {
-   "7": 20,
-   "30": 50,
-   "60": 28,
+   "7": 17,
+   "30": 48,
+   "60": 27,
    "90": 18
   },
   "booked_60": 16,
@@ -70,8 +70,8 @@
   "fail_detail": "",
   "occ": {
    "7": 0,
-   "30": 54,
-   "60": 38,
+   "30": 52,
+   "60": 37,
    "90": 25
   },
   "booked_60": 22,
@@ -90,8 +90,8 @@
   "fail_detail": "",
   "occ": {
    "7": 0,
-   "30": 61,
-   "60": 38,
+   "30": 59,
+   "60": 37,
    "90": 25
   },
   "booked_60": 22,
@@ -105,19 +105,19 @@
   "building": "Pelican",
   "source": "jalan",
   "source_status": "OK",
-  "booking_status": "OK",
-  "ref_price": 53273,
-  "fail_detail": "",
+  "booking_status": "失敗",
+  "ref_price": null,
+  "fail_detail": "Booking: no available night to quote",
   "occ": {
-   "7": 43,
-   "30": 33,
-   "60": 35,
-   "90": 40
+   "7": null,
+   "30": null,
+   "60": 40,
+   "90": 46
   },
-  "booked_60": 11,
-  "new_book": 3,
+  "booked_60": 6,
+  "new_book": 6,
   "cancel": 0,
-  "est_rev_60": 586003
+  "est_rev_60": null
  },
  {
   "name": "andon 行灯 / andon",
@@ -131,11 +131,11 @@
   "occ": {
    "7": null,
    "30": null,
-   "60": 56,
-   "90": 53
+   "60": 67,
+   "90": 64
   },
-  "booked_60": 9,
-  "new_book": 0,
+  "booked_60": 10,
+  "new_book": 6,
   "cancel": 0,
   "est_rev_60": null
  }
